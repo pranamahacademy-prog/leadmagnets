@@ -43,9 +43,6 @@ ella», y en la tarjeta que se ve al compartir el enlace.
              12 preguntas · Resultado al momento
 ```
 
-En la portada pone «miles de veces» y la cifra concreta, 20.000, se deja para el
-CTA final. Así la cifra llega cuando la persona ya se ha observado.
-
 ## 4 y 5. Las 12 preguntas y sus respuestas
 
 Todas usan la **misma escala de frecuencia**, sin excepciones:
@@ -303,62 +300,32 @@ respiración que trabaja más de lo necesario.
 
 ## 12. CTA final
 
-Es un bloque en azul noche, la única pieza en negativo de todo el test.
+Es un bloque en azul noche, la única pieza en negativo de todo el test. Invita
+a una valoración gratuita personalizada con Carmen y es igual en los tres
+niveles.
 
 > EL SIGUIENTE PASO
 >
-> **Respiras unas 20.000 veces al día y, probablemente, nadie te ha enseñado a
-> *observar* cómo lo haces.**
+> **¿Y cómo puedes aplicar todo esto a tu caso *concreto*?**
 >
-> *(frase según el nivel)*
+> La información que acabas de descubrir tiene mucho valor, pero su verdadero
+> potencial está en entender cómo aplicarla a tu situación personal, a tus
+> síntomas y a tu forma de respirar.
 >
-> *(cierre según el nivel)*
+> Por eso, te invito a realizar una valoración gratuita conmigo, en la que
+> podremos identificar tu punto de partida y orientarte sobre cómo empezar a
+> mejorar tu respiración.
 >
-> **En mi grupo gratuito de WhatsApp comparto cada semana píldoras de valor 🫰🏻**
->
-> **[ ACCEDER AL GRUPO GRATUITO ]**
->
-> Puedes salir cuando quieras, sin compromiso
+> **[ SOLICITAR MI VALORACIÓN GRATUITA ]**
 >
 > *Carmen · Método Pranamah*
 
-Frase según el nivel:
-
-- **Nivel 1:** Tienes una buena base, y eso es justo lo que permite afinar:
-  aprender a observar tu respiración y a mantenerla tranquila también cuando el
-  día se complica.
-- **Nivel 2:** Ahora que sabes qué puede estar ocurriendo, el siguiente paso no
-  es intentar respirar perfecto. Es reeducar poco a poco esos hábitos hasta que
-  respirar bien vuelva a ser lo automático.
-- **Nivel 3:** Lo que has descubierto hoy no se resuelve forzando respiraciones
-  profundas. Se trabaja con método: observar, reeducar y dar tiempo al cuerpo
-  para que vuelva a un patrón más tranquilo.
-
-Cierre según el nivel:
-
-- **Nivel 1:** Si quieres aprender a observar y afinar tu respiración, puedes
-  hacerlo conmigo dentro de Método Pranamah.
-- **Niveles 2 y 3:** Si quieres aprender a reeducar estos patrones y empezar a
-  respirar de una forma más funcional, puedes hacerlo conmigo dentro de Método
-  Pranamah.
-
-En el nivel 1 no se habla de «reeducar estos patrones»: sería contradecir el
-resultado que la persona acaba de leer.
-
 En móvil el orden cambia para que el botón se vea sin desplazarse: titular,
-línea del grupo, botón y nota, y debajo, centrados, la frase y el cierre según
-el nivel y la firma.
+botón y, debajo, centrados, los dos párrafos y la firma.
 
-**Destino del botón:** el grupo gratuito de WhatsApp de Carmen
-(`https://chat.whatsapp.com/J76Fz96EtWj9IzNMKX3k4o`), en la constante `CTA_URL`
-al principio del `<script>` de `index.html`. Se abre en la misma pestaña para
-que, desde el navegador de Instagram, el móvil pase el enlace a WhatsApp.
-
-**Sobre la cifra de 20.000:** un adulto en reposo respira entre 12 y 20 veces por
-minuto, es decir, entre 17.280 y 28.800 veces al día. 20.000 corresponde a unas
-14 respiraciones por minuto: es una cifra redonda y prudente, y por eso va con
-«unas». Si se quiere la versión más conservadora posible: «más de 17.000 veces
-al día».
+**Destino del botón:** `https://wa.link/78yba4`, en la constante `CTA_URL` al
+principio del `<script>` de `index.html`. Se abre en la misma pestaña para que,
+desde el navegador de Instagram, el móvil pase el enlace a WhatsApp.
 
 ## 13. Aviso
 
@@ -376,7 +343,7 @@ un profesional sanitario». Es la única indicación sanitaria del test.
 | **1 · Portada** | Círculo que respira, antetítulo, titular, regla arena, entradilla, subtítulo, botón «Empezar test», «12 preguntas · Resultado al momento». Con un test a medias: «Continuar el test», «Ibas por la pregunta N de 12» y el enlace «Empezar desde el principio». |
 | **2 a 13 · Preguntas** | Una por pantalla, con su emoji arriba. El bloque de la pregunta reserva la altura de la más larga, así que el antetítulo y las respuestas están siempre en el mismo sitio y no parece que se cambie de pantalla. Arriba, una línea fina de progreso y «3 de 12». Debajo, el antetítulo, la pregunta en Playfair, una pista opcional de una línea y 4 botones grandes a todo el ancho de la columna, rellenos de arena suave para que contrasten con el fondo crudo; la elegida pasa a azul noche con el texto claro. Al tocar una respuesta, avanza sola en 0,3 s. «← Anterior» discreto debajo. |
 | **14 · Cálculo** | Círculo que respira, «Leyendo tus respuestas…» y debajo «Comprobando qué señales se repiten en tu caso.», 1,6 s. |
-| **15 · Resultado** | Primero el nivel: aro con la nota (la cifra centrada en el aro), insignia y titular. Justo después, el bloque azul noche de «El siguiente paso»; en móvil el botón de la comunidad va nada más acabar el titular del CTA, así que se ve sin desplazarse, y los textos del CTA van debajo del botón. Después, el detalle: textos del nivel, área predominante y mapa respiratorio. En escritorio, nivel y detalle forman una sola tarjeta a la izquierda y el CTA va a la derecha. |
+| **15 · Resultado** | Primero el nivel: aro con la nota (la cifra centrada en el aro), insignia y titular. Justo después, el bloque azul noche de «El siguiente paso»; en móvil el botón de la valoración gratuita va nada más acabar el titular del CTA, así que se ve sin desplazarse, y los textos del CTA van debajo del botón. Después, el detalle: textos del nivel, área predominante y mapa respiratorio. En escritorio, nivel y detalle forman una sola tarjeta a la izquierda y el CTA va a la derecha. |
 
 Diseño según el manual de marca: fondo blanco roto, tarjetas en crema, todo el
 texto en azul noche (claro sobre azul noche), arena solo como superficie

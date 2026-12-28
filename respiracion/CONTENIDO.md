@@ -144,8 +144,7 @@ Por qué así:
   merece la pena observar.
 - **El nivel 3 exige un patrón repetido y repartido.** Un total de 21 solo se
   alcanza con al menos cinco respuestas frecuentes y señales en tres áreas como
-  mínimo. Por eso el texto del nivel 3 puede decir «en más de un área» sin
-  equivocarse nunca.
+  mínimo.
 - **Calibración.** En una simulación con respuestas típicas de población
   general (sobre todo «Nunca» y «A veces»), alrededor de la mitad sale en
   nivel 1, la otra mitad en nivel 2 y prácticamente nadie en nivel 3. Con una
@@ -169,7 +168,7 @@ puntos hay:
 **Tope en 6.** Como en el test de sueño, quien saldría con 7, 8 o 9 ve un 6, para
 que nadie termine el test con la sensación de no tener nada que mejorar. Un 6
 nunca se presenta como «Buena base»: el resultado que se enseña (insignia,
-titular, textos, antetítulo del área y CTA) sigue siempre a la nota mostrada.
+titular y antetítulo del área) sigue siempre a la nota mostrada.
 En la práctica, «Buena base» no aparece mientras el tope esté puesto; sus textos
 se conservan en el código y vuelven a salir si la constante `TOPE` pasa a 10.
 
@@ -208,43 +207,17 @@ Cada área lleva delante su emoji (👃 Nariz y boca · 🎈 Volumen de aire · 
 hombros · 🚶 En movimiento · 🫁 Aire y tensión). Hace que el resultado se perciba
 como propio sin parecer un informe clínico.
 
-## 10. Texto completo de los 3 resultados
+## 10. Texto de los 3 resultados
 
-### Nivel 1 · Buena base
+Cada nivel muestra su insignia y su titular junto al aro de la nota. No lleva
+párrafos propios: después vienen el bloque de la valoración gratuita y el área
+predominante.
 
-> **Tu respiración tiene una buena *base***
->
-> Tu respiración parece adaptarse bien a tu día a día. Puede que destaque algún
-> hábito concreto, pero las señales frecuentes son pocas y no forman un patrón
-> general.
->
-> Y un dato que sorprende a mucha gente: respirar bien no es respirar más. Una
-> respiración eficiente suele ser tranquila, nasal y casi imperceptible en reposo.
-
-Antetítulo del bloque de área: **Lo que merece la pena observar**
-
-### Nivel 2 · Hábitos a revisar
-
-> **Tu respiración puede estar trabajando *más* de lo necesario**
->
-> Aparecen varias señales de que tu respiración puede estar haciendo un esfuerzo
-> extra en tu día a día. Seguramente llevas tiempo así y lo has normalizado.
->
-> La buena noticia: los patrones respiratorios se pueden entrenar.
-
-Antetítulo del bloque de área: **Dónde se nota más**
-
-### Nivel 3 · Merece atención
-
-> **Tu respiración merece más *atención***
->
-> Aparecen varias señales frecuentes, y en más de un área. No es un diagnóstico
-> ni significa que tengas una enfermedad.
->
-> Sí indica que merece la pena observar y evaluar tu patrón respiratorio con más
-> detalle, porque puede estar influyendo en cómo te sientes cada día.
-
-Antetítulo del bloque de área: **Dónde se nota más**
+| Nivel | Insignia | Titular | Antetítulo del bloque de área |
+|---|---|---|---|
+| 1 | Buena base | Tu respiración tiene una buena *base* | Lo que merece la pena observar |
+| 2 | Hábitos a revisar | Tu respiración puede estar trabajando *más* de lo necesario | Dónde se nota más |
+| 3 | Merece atención | Tu respiración merece más *atención* | Dónde se nota más |
 
 ## 11. Variaciones según el área predominante
 
@@ -306,6 +279,7 @@ niveles.
 
 > *(foto de Carmen en un marco circular)* **Carmen Mateos Álvarez**
 > CREADORA DEL MÉTODO PRANAMAH
+> Instructora certificada Buteyko Clinic International
 >
 > EL SIGUIENTE PASO
 >
@@ -316,8 +290,8 @@ niveles.
 > síntomas y a tu forma de respirar.
 >
 > Por eso, te invito a realizar una valoración gratuita conmigo, en la que
-> podremos identificar tu punto de partida y orientarte sobre cómo empezar a
-> mejorar tu respiración.
+> podremos identificar tu punto de partida y valorar cuál es la mejor opción
+> para empezar a mejorar tu salud.
 >
 > **[ SOLICITAR MI VALORACIÓN GRATUITA ]**
 
@@ -348,7 +322,7 @@ un profesional sanitario». Es la única indicación sanitaria del test.
 | **1 · Portada** | Círculo que respira, antetítulo, titular, regla arena, entradilla, subtítulo, botón «Empezar test», «12 preguntas · Resultado al momento». Con un test a medias: «Continuar el test», «Ibas por la pregunta N de 12» y el enlace «Empezar desde el principio». |
 | **2 a 13 · Preguntas** | Una por pantalla, con su emoji arriba. El bloque de la pregunta reserva la altura de la más larga, así que el antetítulo y las respuestas están siempre en el mismo sitio y no parece que se cambie de pantalla. Arriba, una línea fina de progreso y «3 de 12». Debajo, el antetítulo, la pregunta en Playfair, una pista opcional de una línea y 4 botones grandes a todo el ancho de la columna, rellenos de arena suave para que contrasten con el fondo crudo; la elegida pasa a azul noche con el texto claro. Al tocar una respuesta, avanza sola en 0,3 s. «← Anterior» discreto debajo. |
 | **14 · Cálculo** | Círculo que respira, «Leyendo tus respuestas…» y debajo «Comprobando qué señales se repiten en tu caso.», 1,6 s. |
-| **15 · Resultado** | Primero el nivel: aro con la nota (la cifra centrada en el aro), insignia y titular. Justo después, el bloque azul noche de «El siguiente paso»; en móvil el botón de la valoración gratuita va nada más acabar el titular del CTA, así que se ve sin desplazarse, y los textos del CTA van debajo del botón. Después, el detalle: textos del nivel, área predominante y mapa respiratorio. En escritorio, nivel y detalle forman una sola tarjeta a la izquierda y el CTA va a la derecha. |
+| **15 · Resultado** | Primero el nivel: aro con la nota (la cifra centrada en el aro), insignia y titular. Justo después, el bloque azul noche de «El siguiente paso»; en móvil el botón de la valoración gratuita va nada más acabar el titular del CTA, así que se ve sin desplazarse, y los textos del CTA van debajo del botón. Después, el detalle: área predominante y mapa respiratorio. En escritorio, nivel y detalle forman una sola tarjeta a la izquierda y el CTA va a la derecha. |
 
 Diseño según el manual de marca: fondo blanco roto, tarjetas en crema, todo el
 texto en azul noche (claro sobre azul noche), arena solo como superficie

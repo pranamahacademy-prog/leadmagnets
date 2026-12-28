@@ -304,6 +304,9 @@ Es un bloque en azul noche, la única pieza en negativo de todo el test. Invita
 a una valoración gratuita personalizada con Carmen y es igual en los tres
 niveles.
 
+> *(foto de Carmen en un marco circular)* **Carmen Mateos Álvarez**
+> CREADORA DEL MÉTODO PRANAMAH
+>
 > EL SIGUIENTE PASO
 >
 > **¿Y cómo puedes aplicar todo esto a tu caso *concreto*?**
@@ -317,11 +320,13 @@ niveles.
 > mejorar tu respiración.
 >
 > **[ SOLICITAR MI VALORACIÓN GRATUITA ]**
->
-> *Carmen · Método Pranamah*
 
-En móvil el orden cambia para que el botón se vea sin desplazarse: titular,
-botón y, debajo, centrados, los dos párrafos y la firma.
+La foto va incrustada en el propio HTML (JPEG de 288 px, unos 12 KB), recortada
+en círculo con un marco de doble aro arena. El bloque y el botón llevan sombra
+para darles profundidad, y el botón se hunde al pulsarlo.
+
+En móvil el orden cambia para que el botón se vea sin desplazarse: autora,
+titular, botón y, debajo, centrados, los dos párrafos.
 
 **Destino del botón:** `https://wa.link/78yba4`, en la constante `CTA_URL` al
 principio del `<script>` de `index.html`. Se abre en la misma pestaña para que,

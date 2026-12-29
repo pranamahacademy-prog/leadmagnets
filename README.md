@@ -4,6 +4,7 @@
 |---|---|---|
 | «Descubre la calidad de tu sueño» | `index.html` | `https://pranamahacademy-prog.github.io/leadmagnets/` |
 | «¿Cómo respiras realmente?» | `respiracion/index.html` | `https://pranamahacademy-prog.github.io/leadmagnets/respiracion/` |
+| «Deja de perseguir el aire» (plan interactivo, palabra FÁCIL) | `falta-de-aire/index.html` | `https://pranamahacademy-prog.github.io/leadmagnets/falta-de-aire/` |
 
 ## Test de respiración — «¿Cómo respiras realmente?»
 
